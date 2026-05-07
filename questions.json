@@ -1,0 +1,559 @@
+{
+  "heading": "OC_MathsMockTest-II",
+  "topics": [
+    {
+      "heading": "MathMockTest-II",
+      "questions": [
+      
+  {
+    "questionNo": 1,
+    "type": "reading_mcq",
+    "passage_title": "Question 1",
+    "passage": "<b>In each of the numbers below, the digit 7 is replaced with 8. </b>",
+    "questions": [
+      {
+        "question": "Which number increases by the greatest amount?",
+        "options": ["35 472", "27 105", "64 237", "72 890", "91 743"],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "questionNo": 2,
+    "type": "reading_mcq",
+    "passage_title": "Question 2",
+    "passage": "<b>A city shuttle had 71 passengers on board.</b><br>At the next stop, some passengers got off, and 16 new passengers got on. After this, there were 65 passengers on the shuttle.",
+    "questions": [
+      {
+        "question": "How many passengers got off?",
+        "options": ["1", "4", "11", "19", "22"],
+        "answer": 4
+      }
+    ]
+  },
+   {
+    "questionNo": 3,
+    "type": "reading_mcq",
+    "passage_title": "Question 3",
+    "passage": "<b>Here is part of Class 5's Friday schedule:</b><br> <img width='100%' src='./assests/images/1.png'>",
+    "questions": [
+      {
+        "question": "How much time is spent in total on break and lunch?",
+        "options": [
+          "45 minutes",
+          "55 minutes",
+          "65 minutes",
+          "75 minutes",
+          "85 minutes"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "questionNo": 4,
+    "type": "reading_mcq",
+    "passage_title": "Question 4",
+    "passage": "<b>Look at this number pattern:</b><br>5, 11, 17, 23, 29, ...",
+    "questions": [
+      {
+        "question": "What is the 11th number in the sequence?",
+        "options": ["35", "59", "60", "65", "89"],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "questionNo": 5,
+    "type": "reading_mcq",
+    "passage_title": "Question 5",
+    "passage": "<b>A small snack pack weighs 25 grams.</b><br>How many packs are needed to make half a kilogram?",
+    "questions": [
+      {
+
+        "options": ["2", "10", "20", "40", "200"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "questionNo": 6,
+    "type": "reading_mcq",
+    "passage_title": "Question 6",
+    "passage": "<b>A coach records how many laps swimmers completed during practice. The diagram shows the number of laps completed by 31 swimmers.</b><br><br> <img width='80%' src='./assests/images/2.png'><br>Ethan counts the number of swimmers who completed 3 or more laps.<br>Chloe counts the number of swimmers who completed fewer than 3 laps.",
+    "questions": [
+      {
+        "question": "What is the difference between their totals?",
+        "options": ["2", "3", "5", "7", "12"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "questionNo": 7,
+    "type": "reading_mcq",
+    "passage_title": "Question 7",
+    "passage": "<b>Daniel buys 8 bottles of juice, all at the same price.</b><br>He pays with $40 and gets $6 change.",
+    "questions": [
+      {
+        "question": "What is the cost of each bottle?",
+        "options": ["$4.75", "$4.25", "$3.00", "$3.20", "$2.50"],
+        "answer": 1
+      }
+    ]
+  },
+ {
+    "questionNo": 8,
+    "type": "reading_mcq",
+    "passage_title": "Question 8",
+    "passage": "<b>Emma cuts a pizza into 10 equal slices.</b><br>She gives 2 slices to Liam.<br>Then gives half of the remaining slices to Mia.<br>Finally, Emma eats 2 slices.",
+    "questions": [
+      {
+        "question": "What fraction of the pizza does Emma have left?",
+        "options": [
+          [
+            {
+              "fraction": {
+                "numerator": "7",
+                "denominator": "10"
+              }
+            }
+          ],
+          [
+            {
+              "fraction": {
+                "numerator": "4",
+                "denominator": "10"
+              }
+            }
+          ],
+          [
+            {
+              "fraction": {
+                "numerator": "3",
+                "denominator": "10"
+              }
+            }
+          ],
+          [
+            {
+              "fraction": {
+                "numerator": "1",
+                "denominator": "5"
+              }
+            }
+          ],
+          [
+            {
+              "fraction": {
+                "numerator": "1",
+                "denominator": "2"
+              }
+            }
+          ]
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "questionNo": 9,
+    "type": "reading_mcq",
+    "passage_title": "Question 9",
+    "passage": "<b>Lucas and Maya both weigh the same toy car using different scales.</b><br><br> <img width='100%' src='./assests/images/3.png'>",
+    "questions": [
+      {
+        "question": "What value does Z represent?",
+        "options": ["12 g", "15 g", "24 g", "30 g", "60 g"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "questionNo": 10,
+    "type": "reading_mcq",
+    "passage_title": "Question 10",
+    "passage": "<b>What number replaces ▲ in the given math sentence?</b><br>16 × 35 = 4 × ▲ × 7",
+    "questions": [
+      {
+      
+        "options": ["3", "4", "5", "15", "20"],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "questionNo": 11,
+    "type": "reading_mcq",
+    "passage_title": "Question 11",
+    "passage": "<b>A rope of length 160 cm is bent to form a rectangle.</b><br>Two of the sides measure 20 cm each. The entire rope is used to make the shape.",
+    "questions": [
+      {
+        "question": "What is the length of one of the longer sides of the rectangle?",
+        "options": ["60 cm", "50 cm", "15 cm", "20 cm", "30 cm"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 12,
+    "type": "reading_mcq",
+    "passage_title": "Question 12",
+    "passage": "<b>Lucas walks around a rectangular park starting at point A.</b><br> <img width='50%' src='./assests/images/4.png'><br>He walks around the park 5 full times, then continues walking along 3 more sides.",
+    "questions": [
+      {
+        "question": "What total distance does Lucas walk?",
+        "options": ["24 m", "31 m", "36 m", "47 m", "57 m"],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "questionNo": 13,
+    "type": "reading_mcq",
+    "passage_title": "Question 13",
+    "passage": "<b>A parallelogram and a square have the same perimeter.</b><br>Lucas measures one side of the square and finds that it is 10 centimetres long.<br>Maya measures the length of the parallelogram and finds that it is 15 centimetres long.",
+    "questions": [
+      {
+        "question": "What is the width of the parallelogram?",
+        "options": ["4 cm", "5 cm", "8 cm", "22 cm", "36 cm"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "questionNo": 14,
+    "type": "reading_mcq",
+    "passage_title": "Question 14",
+    "passage": "<b>Lucas is decorating a bracelet using coloured beads.</b><br>He follows a repeating pattern:<br>  <b>•</b>  Add 2 green beads and then 3 yellow beads.<br>When the bracelet is finished, it has 15 yellow beads.",
+    "questions": [
+      {
+        "question": "How many green beads are on the bracelet?",
+        "options": ["6", "8", "10", "12", "24"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "questionNo": 15,
+    "type": "reading_mcq",
+    "passage_title": "Question 15",
+    "passage": "<b>Three garden plots labeled P, Q, and R are drawn on grid paper.</b><br><br> <img width='50%' src='./assests/images/5.png'>",
+    "questions": [
+      {
+        "question": "Which is the correct order from largest area to smallest area?",
+        "options": ["P, Q, R", "P, R, Q", "Q, P, R", "Q, R, P", "R, Q, P"],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "questionNo": 16,
+    "type": "reading_mcq",
+    "passage_title": "Question 16",
+    "passage": "<b>Daniel has these notes in his wallet:</b><ul><li>Four $5 notes</li><li>Two $10 notes</li><li>Two $20 notes</li></ul>He picks one note at random.<br><br>Statement 1: He is more likely to pick a $5 note than a $20 note.<br>Statement 2: He is equally likely to pick a $5 note or not pick a $5 note.<br>Statement 3: It is certain that he picks a note worth more than $4.",
+    "questions": [
+      {
+        "question": "Which statements are correct?",
+        "options": ["Statement 1 only", "Statement 2 only", "Statements 1 and 2 only", "Statements 2 and 3 only", "Statements 1, 2 and 3"],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "questionNo": 17,
+    "type": "reading_mcq",
+    "passage_title": "Question 17",
+    "passage": "<b>Aryan is rotating a steering wheel.</b><br>He follows this instruction repeatedly:<br> Turn the wheel clockwise through an acute angle.<br>After some time, he has rotated the wheel by at least one full turn.",
+    "questions": [
+      {
+        "question": "What is the smallest number of times he could have followed the instruction?",
+        "options": ["4", "5", "6", "7", "8"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "questionNo": 18,
+    "type": "reading_mcq",
+    "passage_title": "Question 18",
+    "passage": "<b>Ethan is solving a number puzzle.</b><br>He must put the same whole number into each box so that both statements are true:<br><br>□ + 4 is greater than 8<br>□ + □ is less than 14<br><br>Ethan notices that more than one number works.",
+    "questions": [
+      {
+        "question": "How many different whole numbers satisfy both conditions?",
+        "options": ["1", "2", "3", "4", "5"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "questionNo": 19,
+    "type": "reading_mcq",
+    "passage_title": "Question 19",
+    "passage": "<b>A digital timer shows 5:55 am.</b><br>How much time will it show after 505 minutes have passed?",
+    "questions": [
+      {
+
+        "options": ["2:20 pm", "2:50 pm", "3:05 pm", "3:10 am", "3:50 am"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 20,
+    "type": "reading_mcq",
+    "passage_title": "Question 20",
+"passage": [
+  "<b>Three friends think about numbers:</b><br>Ethan counts how many halves make ",
+  { "fraction": { "whole": "2", "numerator": "1", "denominator": "2" } },
+  "<br>Noah counts how many thirds make ",
+  { "fraction": { "whole": "2", "numerator": "1", "denominator": "3" } },
+  "<br>Lily counts how many quarters make ",
+  { "fraction": { "whole": "1", "numerator": "1", "denominator": "2" } }
+],
+    "questions": [
+      {
+        "question": "What is the correct order of their counts from smallest to largest?",
+        "options": ["Ethan, Lily, Noah", "Noah, Ethan, Lily", "Noah, Lily, Ethan", "Lily, Ethan, Noah", "Lily, Noah, Ethan"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 21,
+    "type": "reading_mcq",
+    "passage_title": "Question 21",
+    "passage": "<b>Ava has 12 pieces of clay with these masses:</b><br><img width='80%' src='./assests/images/6.png'><br>She combines them into one lump and then splits it into two equal parts.",
+    "questions": [
+      {
+        "question": "What is the mass of each part?",
+        "options": ["87 g", "137 g", "162 g", "237 g", "274 g"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "questionNo": 22,
+    "type": "reading_mcq",
+    "passage_title": "Question 22",
+    "passage": "<b>Which of the following combinations can make 100 when adding three whole numbers?</b><br>1. Two even numbers and one odd number<br>2. Two odd numbers and one even number<br>3. Three odd numbers<br>4. Three even numbers",
+    "questions": [
+      {
+        
+        "options": ["1 only", "1 and 2 only", "1 and 3 only", "2 and 4 only", "2, 3 and 4 only"],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "questionNo": 23,
+    "type": "reading_mcq",
+    "passage_title": "Question 23",
+    "passage": "<b>A jar contains 25 beads:</b><ul><li>3 blue</li><li>4 red</li><li>8 yellow</li><li>10 green</li></ul>Sophia picks one bead without looking.",
+    "questions": [
+      {
+        "question": "Which event is least likely?",
+        "options": ["The bead is blue or red", "The bead is yellow", "The bead is not green", "The bead is not blue", "The bead is neither red nor green"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 24,
+    "type": "reading_mcq",
+    "passage_title": "Question 24",
+    "passage": "<b>Ethan counted how many letters were in each word of a short paragraph. He recorded the results in a bar chart.</b><br> <img width='80%' src='./assests/images/7.png'>",
+    "questions": [
+      {
+        "question": "What is the total number of letters in the paragraph?",
+        "options": ["9", "10", "30", "57", "70"],
+        "answer": 4
+      }
+    ]
+  },
+ {
+    "questionNo": 25,
+    "type": "reading_mcq",
+    "passage_title": "Question 25",
+    "passage": [
+      "<b>Barky pet food is sold in two different pack sizes.</b><br>A pack containing 500 g costs $1.<br>A pack containing ",
+      {
+        "fraction": {
+          "whole": "2",
+          "numerator": "1",
+          "denominator": "2"
+        }
+      },
+      " kg costs $4.50.<br>Ethan needs to buy exactly 4 kg of pet food."
+    ],
+    "questions": [
+      {
+        "question": "What is the lowest total price he can pay?",
+        "options": [
+          "$7.50",
+          "$7",
+          "$6.50",
+          "$6",
+          "$5.50"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 26,
+    "type": "reading_mcq",
+    "passage_title": "Question 26",
+    "passage": [
+      "<b>Oliver counts from 4 to 7 using jumps of ",
+      {
+        "fraction": {
+          "numerator": "1",
+          "denominator": "3"
+        }
+      },
+      "<br>Emma counts from 6 to 8 using jumps of ",
+      {
+        "fraction": {
+          "numerator": "1",
+          "denominator": "4"
+        }
+      },
+      "</b>"
+    ],
+    "questions": [
+      {
+        "question": "Which statement is correct?",
+        "options": [
+          "Emma makes 2 more jumps than Oliver",
+          "Emma makes 1 more jump than Oliver",
+          "They make the same number of jumps",
+          "Oliver makes 2 more jumps than Emma",
+          "Oliver makes 1 more jump than Emma"
+        ],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "questionNo": 27,
+    "type": "reading_mcq",
+    "passage_title": "Question 27",
+    "passage": "<b>Ethan has two identical block structures. Each structure is made of identical cubes.</b><br><br> <img width='80%' src='./assests/images/8.png'> He breaks both structures into individual cubes.<br>He then builds smaller shapes shown below:<br><br> <img width='60%' src='./assests/images/9.png'>",
+    "questions": [
+      {
+        "question": "How many of these smaller shapes can he make completely?",
+        "options": ["9", "10", "11", "12", "13"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 28,
+    "type": "reading_mcq",
+    "passage_title": "Question 28",
+    "passage": "<b>Arjun writes down the smallest 3-digit number that uses three different digits.<br>Meera writes down the largest 3-digit number that uses three different digits.</b>",
+    "questions": [
+      {
+        "question": "What is the difference of their two numbers?",
+        "options": ["885", "998", "1099", "1007", "1110"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 29,
+    "type": "reading_mcq",
+    "passage_title": "Question 29",
+    "passage": "<b>Ethan is comparing ages in his family.</b><br>Noah is 7 years younger than Liam.<br>Liam is 5 years older than Ava.<br>Oliver is 13 years older than Noah.<br>Oliver is older than Ava.",
+    "questions": [
+      {
+        "question": "How many years older is Oliver than Ava?",
+        "options": ["6", "8", "11", "13", "15"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "questionNo": 30,
+    "type": "reading_mcq",
+    "passage_title": "Question 30",
+    "passage": "<b>A shape is made out of squares, as shown.</b><br><img width='50%' src='./assests/images/10.png'>",
+    "questions": [
+      {
+        "question": "How will the shape look after it is turned a quarter of a turn anti-clockwise?",
+        "options": ["assests/images/11.png", "assests/images/12.png", "assests/images/13.png", "assests/images/14.png", "assests/images/15.png"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 31,
+    "type": "reading_mcq",
+    "passage_title": "Question 31",
+    "passage": "<b>A notebook costs $1.40 and an eraser costs 80 cents.</b><br>Lily buys a notebook and an eraser and pays with a $10 note.<br>The cashier has no $1 or $2 coins, and no notes.<br>Lily's change contains exactly nine 50 cent coins.",
+    "questions": [
+      {
+        "question": "What is the greatest number of 20 cent coins that Lily could have in her change?",
+        "options": ["24", "26", "27", "20", "16"],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "questionNo": 32,
+    "type": "reading_mcq",
+    "passage_title": "Question 32",
+    "passage": "<b>A school is planning events across the term.</b><br>The principal notes that 11th August 1999 was a Wednesday.<br>The school wants to know the day for another event scheduled on 21st September 1999.",
+    "questions": [
+      {
+        "question": "Which day of the week will this event fall on?",
+        "options": ["Friday", "Saturday", "Sunday", "Monday", "Tuesday"],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "questionNo": 33,
+    "type": "reading_mcq",
+    "passage_title": "Question 33",
+    "passage": "<b>Four friends Oliver, Bella, Chloe, and Daniel are standing at the four corners of a square playground. A compass shows south (as shown with an arrow).</b><br><br> <img width='80%' src='./assests/images/17.png'><br>Oliver is facing south-east and looking at Chloe.<br>Chloe is facing west and looking at Daniel.<br>Daniel is looking at Bella.",
+    "questions": [
+      {
+        "question": "Which direction is Daniel facing?",
+        "options": ["North-east", "North", "North-west", "West", "South-west"],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "questionNo": 34,
+    "type": "reading_mcq",
+    "passage_title": "Question 34",
+    "passage": "<b>Oliver and Noah had 12 cherries. They ate all of them.</b><br>Noah ate twice as many cherries as Oliver.",
+    "questions": [
+      {
+        "question": "How many cherries did Noah eat?",
+        "options": ["3", "4", "8", "10", "12"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "questionNo": 35,
+    "type": "reading_mcq",
+    "passage_title": "Question 35",
+    "passage": "<b>Liam has a special event on Tuesday 7th January.<br> Ava's event is 20 days before Liam's event.</b><br> <img width='80%' src='./assests/images/18.png'>",
+    "questions": [
+      {
+        "question": "On what day and date is Ava's event?",
+        "options": ["Tuesday 17th December", "Wednesday 17th December", "Tuesday 18th December", "Tuesday 19th December", "Wednesday 18th December"],
+        "answer": 4
+      }
+    ]
+  }
+
+      ]
+    }
+  ]
+}

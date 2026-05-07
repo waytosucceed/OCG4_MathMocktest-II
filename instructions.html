@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instructions</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/x-icon" href="./assests/logo/Logo_last.png" />
+    <style>
+      /* ── RESET & BASE ── */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: #e8edf2;
+        overflow: hidden;
+      }
+
+      /* ── HEADER (same as questions.html) ── */
+      header.header {
+        display: flex;
+        align-items: center;
+        background: #fff;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        padding: 6px 20px;
+        position: relative;
+        z-index: 10;
+      }
+
+      /* ── TOP BAR ── */
+      .instr-top-bar {
+        background: #dce6f4;
+        border-bottom: 2px solid #b0c4de;
+        height: 46px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Segoe UI", Arial, sans-serif;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #1a3a6b;
+        letter-spacing: 0.04em;
+      }
+
+      /* ── MAIN CONTENT AREA ── */
+      .instr-body {
+        height: calc(
+          100vh - 46px - 56px - 60px
+        ); /* minus topbar, bottombar, header */
+        overflow-y: auto;
+        padding: 28px 32px 20px;
+        background: #fff;
+        margin: 0 auto;
+        max-width: 1100px;
+      }
+
+      /* ── SCREEN VISIBILITY ── */
+      .instr-screen {
+        display: none;
+      }
+      .instr-screen.active {
+        display: block;
+      }
+
+      /* ── HEADING ── */
+      .instr-heading {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #111;
+        margin-bottom: 22px;
+      }
+
+      /* ── INSTRUCTION TABLE ── */
+      .instr-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 10px;
+      }
+      .instr-table td {
+        border: 1px solid #c8d4e0;
+        vertical-align: top;
+        padding: 18px 20px;
+      }
+      .instr-table td:first-child {
+        width: 58%;
+      }
+      .instr-table td:last-child {
+        width: 42%;
+        background: #f5f8fc;
+        text-align: center;
+        vertical-align: middle;
+      }
+      .instr-feature-title {
+        font-weight: 700;
+        font-size: 1.05rem;
+        color: #111;
+        margin-bottom: 10px;
+      }
+      .instr-feature-text {
+        font-size: 0.97rem;
+        color: #333;
+        line-height: 1.65;
+        margin-bottom: 8px;
+      }
+      .instr-feature-text strong {
+        font-weight: 700;
+      }
+
+      /* ── DEMO ELEMENTS ── */
+      .demo-btn-row {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        align-items: center;
+      }
+      .demo-btn {
+        background: #1a3a6b;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        padding: 10px 22px;
+        font-size: 1rem;
+        font-weight: 700;
+        cursor: default;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .demo-btn.ghost {
+        background: #e8edf2;
+        color: #1a3a6b;
+        border: 2px solid #1a3a6b;
+      }
+
+      .demo-flag-btn {
+        background: #e8edf2;
+        border: 1px solid #b0c4de;
+        border-radius: 4px;
+        padding: 8px 18px;
+        font-size: 1rem;
+        font-weight: 600;
+        color: #333;
+        cursor: default;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .demo-counter-bar {
+        background: #dce6f4;
+        border-radius: 6px;
+        padding: 10px 18px;
+        font-size: 1rem;
+        font-weight: 700;
+        color: #1a3a6b;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+      .demo-grid-icon {
+        display: inline-grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3px;
+        cursor: default;
+      }
+      .demo-grid-icon span {
+        width: 7px;
+        height: 7px;
+        background: #1a3a6b;
+        border-radius: 1px;
+        display: block;
+      }
+
+      .demo-pgrid-mini {
+        background: #fff;
+        border: 1px solid #d0d0d0;
+        border-radius: 6px;
+        padding: 10px 14px;
+        font-size: 0.85rem;
+        text-align: left;
+        max-width: 280px;
+        margin: 0 auto;
+      }
+      .demo-pgrid-mini .pgrid-title {
+        font-weight: 700;
+        color: #1a3a6b;
+        margin-bottom: 8px;
+        font-size: 0.9rem;
+        text-align: center;
+      }
+      .demo-pgrid-mini .pgrid-legend-row {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 8px;
+        font-size: 0.78rem;
+        color: #555;
+        align-items: center;
+      }
+      .demo-pgrid-mini .pgrid-legend-row .dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 2px;
+        display: inline-block;
+        vertical-align: middle;
+        margin-right: 3px;
+      }
+      .demo-pgrid-mini .pgrid-cells {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .demo-pgrid-mini .pgrid-cell {
+        width: 32px;
+        height: 32px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        background: #f5f5f5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: #555;
+      }
+      .demo-pgrid-mini .pgrid-cell.ans {
+        background: #1a3a6b;
+        color: #fff;
+        border-color: #1a3a6b;
+      }
+      .demo-pgrid-mini .pgrid-cell.cur {
+        box-shadow: 0 0 0 2px #f5a623;
+      }
+
+      /* Timer demo */
+      .demo-timer {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #dce6f4;
+        border-radius: 6px;
+        padding: 8px 16px;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #1a3a6b;
+      }
+      .demo-hide-btn {
+        background: rgba(26, 58, 107, 0.1);
+        border: 1px solid #b0c4de;
+        border-radius: 8px;
+        padding: 2px 8px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #1a3a6b;
+        cursor: default;
+      }
+
+      /* Toggle arrow demo */
+      .demo-toggle-wrap {
+        display: flex;
+        border: 1px solid #d0d0d0;
+        border-radius: 6px;
+        overflow: hidden;
+        height: 80px;
+        max-width: 260px;
+        margin: 0 auto;
+        font-size: 0.78rem;
+      }
+      .demo-toggle-left {
+        flex: 1;
+        background: #fff;
+        border-right: 1px solid #d0d0d0;
+        padding: 8px;
+        color: #555;
+        font-size: 0.75rem;
+        line-height: 1.4;
+        overflow: hidden;
+      }
+      .demo-toggle-mid {
+        width: 24px;
+        background: #e8edf2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      .demo-toggle-arrow {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #1a3a6b;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.7rem;
+        font-weight: 900;
+        cursor: default;
+      }
+      .demo-toggle-right {
+        flex: 1;
+        background: #f8f9fb;
+        padding: 8px;
+        color: #555;
+        font-size: 0.75rem;
+        line-height: 1.4;
+      }
+
+      /* ── SCREEN 3: CONFIRMATION DIALOG ── */
+      .confirm-overlay {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        min-height: 300px;
+      }
+      .confirm-card {
+        border: 3px solid #1a7abf;
+        border-radius: 6px;
+        padding: 36px 40px;
+        max-width: 480px;
+        width: 100%;
+        text-align: center;
+        background: #fff;
+      }
+      .confirm-card .test-name {
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #111;
+        margin-bottom: 24px;
+        line-height: 1.4;
+      }
+      .confirm-card .confirm-question {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #111;
+        margin-bottom: 10px;
+      }
+      .confirm-card .confirm-sub {
+        font-size: 0.9rem;
+        color: #555;
+        margin-bottom: 28px;
+      }
+      .confirm-btn-row {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+      }
+      .confirm-btn {
+        background: #1a3a6b;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        padding: 12px 40px;
+        font-size: 1rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.15s;
+        min-width: 110px;
+      }
+      .confirm-btn:hover {
+        background: #14305a;
+      }
+
+      /* ── SCREEN 4: START CARD ── */
+      .start-overlay {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        min-height: 300px;
+      }
+      .start-card {
+        border: 3px solid #1a7abf;
+        border-radius: 6px;
+        padding: 44px 48px;
+        max-width: 480px;
+        width: 100%;
+        text-align: center;
+        background: #fff;
+      }
+      .start-card .test-name {
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #111;
+        margin-bottom: 36px;
+        line-height: 1.4;
+      }
+      .start-btn {
+        background: #1a3a6b;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        padding: 14px 60px;
+        font-size: 1.1rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.15s;
+        width: 100%;
+        max-width: 280px;
+      }
+      .start-btn:hover {
+        background: #14305a;
+      }
+
+      /* ── BOTTOM NAV BAR ── */
+      .instr-nav-bar {
+        position: fixed;
+        bottom: 0;
+        left: clamp(16px, 4vw, 60px);
+        right: clamp(16px, 4vw, 60px);
+        width: auto;
+        max-width: 1200px;
+        margin: 0 auto;
+        height: 56px;
+        background: #e8e8e8;
+        display: flex;
+        align-items: stretch;
+        z-index: 999;
+        box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        border-top: 1px solid #d0d0d0;
+      }
+      .instr-nav-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        flex: 0 0 140px;
+        width: 140px;
+        height: 100%;
+        background: #1a3a6b;
+        color: #fff;
+        border: none;
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        font-size: clamp(13px, 1.8vw, 16px);
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.15s;
+        letter-spacing: 0.03em;
+        white-space: nowrap;
+      }
+      .instr-nav-btn:hover {
+        background: #14305a;
+      }
+      .instr-nav-btn:disabled {
+        opacity: 0.35;
+        cursor: default;
+      }
+      .instr-nav-btn .arrow {
+        font-size: clamp(0.9rem, 2vw, 1.3rem);
+        font-weight: 900;
+      }
+
+      /* ── SCREEN DOTS ── */
+      .screen-dots {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+      }
+      .screen-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: rgba(26, 58, 107, 0.25);
+        transition: background 0.15s;
+      }
+      .screen-dot.active {
+        background: #1a3a6b;
+      }
+
+      /* ── RESPONSIVE ── */
+      @media (max-width: 700px) {
+        .instr-body {
+          padding: 16px 14px 16px;
+        }
+        .instr-table td {
+          padding: 12px 10px;
+        }
+        .instr-table td:first-child {
+          width: 100%;
+          display: block;
+        }
+        .instr-table td:last-child {
+          width: 100%;
+          display: block;
+        }
+        .instr-heading {
+          font-size: 1.2rem;
+        }
+        .instr-nav-btn {
+          font-size: 0.78rem;
+          gap: 4px;
+          flex: 0 0 90px;
+          width: 90px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER (same logos as rest of app) -->
+    <header class="header">
+      <img src="./assests/logo/Logo.png" alt="Logo" class="logo" />
+      <span
+        ><img src="./assests/logo/header.png" alt="Header" class="header-image"
+      /></span>
+    </header>
+
+    <!-- TOP BAR -->
+    <div class="instr-top-bar">Instructions</div>
+
+    <!-- SCROLLABLE CONTENT -->
+    <div class="instr-body" id="instrBody">
+      <!-- ══════════════════════════════════════
+         SCREEN 1: Navigation instructions
+    ══════════════════════════════════════ -->
+      <div class="instr-screen active" id="screen-1">
+        <div class="instr-heading">How to navigate the test?</div>
+        <table class="instr-table">
+          <tr>
+            <td>
+              <div class="instr-feature-title">Next and Back</div>
+              <p class="instr-feature-text">
+                Once you've selected your answer, you will need to click
+                <strong>'Next'</strong> to go to the next question. The test
+                won't automatically take you to the next question.
+              </p>
+              <p class="instr-feature-text">
+                You can use the <strong>'Back'</strong> button to review
+                previous questions or change your answers.
+              </p>
+            </td>
+            <td>
+              <div class="demo-btn-row">
+                <div class="demo-btn ghost">
+                  <span class="arrow">&#9664;</span> Back
+                </div>
+                <div class="demo-btn">
+                  Next <span class="arrow">&#9654;</span>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="instr-feature-title">Flag feature</div>
+              <p class="instr-feature-text">
+                If you are finding a question difficult to answer, select your
+                best guess and then click the flag icon to remind yourself to go
+                back to it if you have time.
+              </p>
+              <p class="instr-feature-text">
+                You can check which questions you flagged using the progress
+                summary (the grid at the top of the page).
+              </p>
+            </td>
+            <td>
+              <div class="demo-flag-btn">
+                <svg
+                  width="16"
+                  height="18"
+                  viewBox="0 0 14 16"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1 1v14M1 1h8l-2 4 2 4H1"
+                    stroke="#555"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Flag
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="instr-feature-title">
+                Question number and progress summary
+              </div>
+              <p class="instr-feature-text">
+                You will always be able to see which question you are up to and
+                how many questions there are in total.
+              </p>
+              <p class="instr-feature-text">
+                If you click the grid icon next to the question counter, it
+                takes you to the progress summary. This shows you where you're
+                up to in the test and reminds you which questions you have
+                flagged to come back to.
+              </p>
+              <p class="instr-feature-text">
+                The progress summary also lets you jump to any question at any
+                time.
+              </p>
+              <p class="instr-feature-text">
+                <strong
+                  >If you have time, don't forget to check it before you finish
+                  the test.</strong
+                >
+              </p>
+            </td>
+            <td>
+              <div class="demo-counter-bar">
+                Question 5 of 8
+                <div class="demo-grid-icon">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="demo-pgrid-mini">
+                <div class="pgrid-title">Progress Summary</div>
+                <div class="pgrid-legend-row">
+                  <span
+                    ><span class="dot" style="background: #1a3a6b"></span
+                    >Answered</span
+                  >
+                  <span
+                    ><span class="dot" style="background: #ccc"></span>Not
+                    answered</span
+                  >
+                </div>
+                <div class="pgrid-cells">
+                  <div class="pgrid-cell ans">1</div>
+                  <div class="pgrid-cell ans">2</div>
+                  <div class="pgrid-cell ans">3</div>
+                  <div class="pgrid-cell ans">4</div>
+                  <div class="pgrid-cell cur">5</div>
+                  <div class="pgrid-cell">6</div>
+                  <div class="pgrid-cell">7</div>
+                  <div class="pgrid-cell">8</div>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- ══════════════════════════════════════
+         SCREEN 2: Timer, toggle, scrolling
+    ══════════════════════════════════════ -->
+      <div class="instr-screen" id="screen-2">
+        <div class="instr-heading">How to navigate the test?</div>
+        <table class="instr-table">
+          <tr>
+            <td>
+              <div class="instr-feature-title">Timer</div>
+              <p class="instr-feature-text">
+                This is your individual countdown timer. Make sure you keep
+                checking the time so that you can complete all the questions.
+              </p>
+              <p class="instr-feature-text">
+                You can click <strong>'Hide time'</strong> if you don't want to
+                see the time. Just make sure you are careful in managing your
+                time though!
+              </p>
+            </td>
+            <td>
+              <div class="demo-timer">
+                ⏱ 00 : 30
+                <span class="demo-hide-btn">Hide</span>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="instr-feature-title">
+                Expanding the reading passage
+              </div>
+              <p class="instr-feature-text">
+                For reading questions, the passage is shown on the left and the
+                question is on the right.
+              </p>
+              <p class="instr-feature-text">
+                If you want to see the passage in full width, click the
+                <strong>arrow (▶)</strong> in the middle of the screen. This
+                hides the question panel so you can read more easily.
+              </p>
+              <p class="instr-feature-text">
+                Click the arrow again to bring the question back.
+              </p>
+            </td>
+            <td>
+              <div class="demo-toggle-wrap">
+                <div class="demo-toggle-left">
+                  <strong style="font-size: 0.72rem">Passage</strong><br />
+                  Read the text below. Then answer the questions...
+                </div>
+                <div class="demo-toggle-mid">
+                  <div class="demo-toggle-arrow">&#9654;</div>
+                </div>
+                <div class="demo-toggle-right">
+                  <strong style="font-size: 0.72rem">Question</strong><br />
+                  Select the best answer from the options below.
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="instr-feature-title">Scrolling down</div>
+              <p class="instr-feature-text">
+                Sometimes, particularly in the Reading Test, you will have to
+                scroll down using the scroll bar so that you can read the whole
+                question or extract.
+              </p>
+              <p class="instr-feature-text">
+                Make sure you scroll down to read all of the text before
+                answering.
+              </p>
+            </td>
+            <td>
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  gap: 6px;
+                  color: #888;
+                  font-size: 0.85rem;
+                "
+              >
+                <div
+                  style="
+                    width: 6px;
+                    height: 60px;
+                    background: #d0d0d0;
+                    border-radius: 3px;
+                    position: relative;
+                  "
+                >
+                  <div
+                    style="
+                      width: 6px;
+                      height: 20px;
+                      background: #1a3a6b;
+                      border-radius: 3px;
+                      position: absolute;
+                      top: 10px;
+                    "
+                  ></div>
+                </div>
+                <span>Scroll</span>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- ══════════════════════════════════════
+         SCREEN 3: Confirmation
+    ══════════════════════════════════════ -->
+      <div class="instr-screen" id="screen-3">
+        <div class="confirm-overlay">
+          <div class="confirm-card">
+            <div class="test-name" id="confirm-test-name">
+              EnglishMockTest-I (Writing)
+            </div>
+            <div class="confirm-question">
+              Are you sure you have finished reading the instructions?
+            </div>
+            <div class="confirm-sub">
+              You will not be able to read them again once the test begins.
+            </div>
+            <div class="confirm-btn-row">
+              <button class="confirm-btn" id="confirm-no-btn">No</button>
+              <button class="confirm-btn" id="confirm-yes-btn">Yes</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+         SCREEN 4: Start test
+    ══════════════════════════════════════ -->
+      <div class="instr-screen" id="screen-4">
+        <div class="start-overlay">
+          <div class="start-card">
+            <div class="test-name" id="start-test-name">
+              EnglishMockTest-I (Writing)
+            </div>
+            <button class="start-btn" id="start-test-btn">Start Test</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- /instr-body -->
+
+    <!-- BOTTOM NAV BAR -->
+    <div class="instr-nav-bar" id="instrNavBar">
+      <button class="instr-nav-btn" id="instr-back-btn" disabled>
+        <span class="arrow">&#9664;</span> Back
+      </button>
+      <div class="screen-dots" id="screenDots">
+        <div class="screen-dot active" data-screen="1"></div>
+        <div class="screen-dot" data-screen="2"></div>
+        <div class="screen-dot" data-screen="3"></div>
+        <div class="screen-dot" data-screen="4"></div>
+      </div>
+      <button class="instr-nav-btn" id="instr-next-btn">
+        Next <span class="arrow">&#9654;</span>
+      </button>
+    </div>
+
+    <script>
+      // ── Get topic from URL ──
+      const urlParams = new URLSearchParams(window.location.search);
+      const topicParam = urlParams.get("topic") || "";
+
+      // Set test name in confirmation and start screens
+      document.getElementById("confirm-test-name").textContent =
+        topicParam || "Practice Test";
+      document.getElementById("start-test-name").textContent =
+        topicParam || "Practice Test";
+
+      // ── Screen navigation ──
+      const TOTAL_SCREENS = 4;
+      let currentScreen = 1;
+
+      const backBtn = document.getElementById("instr-back-btn");
+      const nextBtn = document.getElementById("instr-next-btn");
+      const dots = document.querySelectorAll(".screen-dot");
+      const navBar = document.getElementById("instrNavBar");
+
+      function showScreen(n) {
+        document
+          .querySelectorAll(".instr-screen")
+          .forEach((s) => s.classList.remove("active"));
+        document.getElementById("screen-" + n).classList.add("active");
+        dots.forEach((d) =>
+          d.classList.toggle("active", parseInt(d.dataset.screen) === n),
+        );
+        backBtn.disabled = n === 1;
+
+        // Screen 3 & 4: hide the nav bar (they have their own buttons)
+        if (n === 3 || n === 4) {
+          navBar.style.display = "none";
+        } else {
+          navBar.style.display = "flex";
+          nextBtn.style.display = "flex";
+          nextBtn.innerHTML =
+            n === 2
+              ? 'Next <span class="arrow">&#9654;</span>'
+              : 'Next <span class="arrow">&#9654;</span>';
+        }
+
+        // Scroll content to top
+        document.getElementById("instrBody").scrollTop = 0;
+        currentScreen = n;
+      }
+
+      backBtn.addEventListener("click", () => {
+        if (currentScreen > 1) showScreen(currentScreen - 1);
+      });
+
+      nextBtn.addEventListener("click", () => {
+        if (currentScreen < TOTAL_SCREENS) showScreen(currentScreen + 1);
+      });
+
+      // Dot clicks
+      dots.forEach((d) => {
+        d.addEventListener("click", () =>
+          showScreen(parseInt(d.dataset.screen)),
+        );
+      });
+
+      // ── Screen 3: Confirmation buttons ──
+      document
+        .getElementById("confirm-no-btn")
+        .addEventListener("click", () => {
+          showScreen(1); // Go back to first instruction page
+        });
+
+      document
+        .getElementById("confirm-yes-btn")
+        .addEventListener("click", () => {
+          showScreen(4); // Go to start screen
+        });
+
+      // ── Screen 4: Start test ──
+      document
+        .getElementById("start-test-btn")
+        .addEventListener("click", () => {
+          if (topicParam) {
+            window.location.href =
+              "questions.html?topic=" + encodeURIComponent(topicParam);
+          } else {
+            window.location.href = "questions.html";
+          }
+        });
+
+      // ── Keyboard navigation ──
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" && currentScreen < 2) nextBtn.click();
+        if (e.key === "ArrowLeft" && currentScreen > 1) backBtn.click();
+      });
+    </script>
+  </body>
+</html>
